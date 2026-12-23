@@ -37,6 +37,10 @@ The skill is written and published on [trademirrorly.com](https://trademirrorly.
 
 Found a mistake, or need help with the app? Write to support@trademirrorly.com.
 
+## License
+
+[MIT](LICENSE), for the files in this repository. It does not cover the TradeMirrorly app, name or logo.
+
 ## Risk
 
 Trading foreign exchange, CFDs, metals, indices and cryptocurrencies carries a high level of risk and may not be suitable for every investor. You can lose more than you deposit. TradeMirrorly is software that copies the Telegram signals and TradingView alerts you choose to your own MetaTrader 4, MetaTrader 5, TradeLocker or Match-Trader account; it does not provide investment advice, choose trades or manage money, and it does not guarantee any result. Signals and alerts come from third parties that TradeMirrorly does not control, and your trades are executed by your broker, whose prices, spreads, slippage and execution TradeMirrorly does not control. Figures shown in screenshots and demos on this site are sample data, not anyone's results. Past performance is not indicative of future results. Test on a demo account first and only trade with money you can afford to lose.
