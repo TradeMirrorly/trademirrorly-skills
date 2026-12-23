@@ -104,10 +104,8 @@ The trader finds the signal in History, in the app. The reason is on its row:
 | Source paused | Its cockpit is paused. Resume it on the Cockpit page, or switch the source on in Sources. |
 | Stopped by the equity protector | A limit of the account was reached. A daily limit ends the next day; after the max drawdown, click **Re-arm** under My brokers → Protector. |
 | Blocked by the news filter | As set: a high-impact release was inside your window. |
-| Not a reply to its signal | Updates must be replies to the original signal. |
+| Not a reply to its signal | If the update was meant for one of your trades, close or change that trade yourself. With Smart AI on, a plain "Close" or "Move SL to BE" needs no reply while the channel has only one signal running on the account. See [replies that manage trades](https://trademirrorly.com/resources/reading-signals/replies-that-manage-trades). |
 | No symbol or side it could read | Teach the channel its words with [channel keywords](https://trademirrorly.com/resources/reading-signals/channel-keywords). |
-
-Since version 1.7, with Smart AI on (the default for a new channel), a plain update such as "Close" also works without being a reply, when that channel has only one signal running on the account. With two or more running it must be a reply.
 
 ## Read before you answer
 
